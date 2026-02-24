@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2nd Cup Organic Coffee</title>
+<style>
+  /* Basic Reset */
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { line-height: 1.6; background: #fdf8f0; color: #3e2f23; }
+
+  /* Header */
+  header { background: #7b4f2d; color: #fff; padding: 2rem 1rem; text-align: center; }
+  header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  header p { font-size: 1.2rem; }
+
+  /* Buttons */
+  .btn { display: inline-block; margin: 0.5rem; padding: 0.75rem 1.5rem; border-radius: 5px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+  .btn-primary { background: #b56e3c; color: #fff; }
+  .btn-primary:hover { background: #a15b2e; }
+  .btn-secondary { background: #fff; color: #7b4f2d; border: 2px solid #7b4f2d; }
+  .btn-secondary:hover { background: #7b4f2d; color: #fff; }
+
+  /* Sections */
+  section { padding: 3rem 1rem; max-width: 1200px; margin: auto; }
+
+  /* Hero Image */
+  .hero { background: url('https://images.unsplash.com/photo-1606216486329-d1e3f845deab?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat; color: #fff; text-align: center; padding: 6rem 1rem; }
+  .hero h2 { font-size: 2rem; margin-bottom: 1rem; text-shadow: 2px 2px 5px rgba(0,0,0,0.5); }
+  .hero p { font-size: 1.2rem; margin-bottom: 1.5rem; text-shadow: 1px 1px 4px rgba(0,0,0,0.5); }
+
+  /* Features */
+  .features { display: flex; flex-wrap: wrap; gap: 1rem; text-align: center; }
+  .feature { flex: 1 1 250px; background: #fff4e6; padding: 2rem; border-radius: 10px; }
+  .feature h3 { margin-bottom: 0.5rem; }
+
+  /* Products */
+  .products { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+  .product { background: #fff; padding: 1.5rem; border-radius: 10px; width: 250px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+  .product img { width: 100%; border-radius: 10px; margin-bottom: 1rem; }
+  .product h4 { margin-bottom: 0.5rem; }
+  .product p { font-size: 0.9rem; margin-bottom: 1rem; }
+
+  /* Footer */
+  footer { background: #7b4f2d; color: #fff; text-align: center; padding: 2rem 1rem; margin-top: 2rem; }
+
+  @media(max-width:768px){
+    .features { flex-direction: column; }
+    .products { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>2nd Cup Organic Coffee</h1>
+  <p>The Cup You Slow Down For</p>
+  <a href="#shop" class="btn btn-primary">Shop Coffee</a>
+  <a href="#about" class="btn btn-secondary">Our Story</a>
+</header>
+
+<section class="hero">
+  <h2>Organic coffee inspired by African landscapes and the second cup.</h2>
+  <p>Medium-dark roast available in 250g & 1kg, whole beans or ground.</p>
+  <a href="#shop" class="btn btn-primary">Shop Now</a>
+</section>
+
+<section id="features">
+  <h2 style="text-align:center; margin-bottom:2rem;">Why Choose 2nd Cup</h2>
+  <div class="features">
+    <div class="feature">
+      <h3>Organic & Clean</h3>
+      <p>100% organic beans, grown without synthetic pesticides or fertilisers.</p>
+    </div>
+    <div class="feature">
+      <h3>Small Batch Roasted</h3>
+      <p>Carefully roasted to bring balance, depth, and smoothness in every cup.</p>
+    </div>
+    <div class="feature">
+      <h3>Mindful Pause</h3>
+      <p>Coffee worth slowing down for, savored in every sip.</p>
+    </div>
+  </div>
+</section>
+
+<section id="shop">
+  <h2 style="text-align:center; margin-bottom:2rem;">Our Coffee</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1602610731201-6b22c04de9a0?auto=format&fit=crop&w=500&q=80" alt="250g Bag">
+      <h4>250g - Medium-Dark Roast</h4>
+      <p>Available as Whole Beans or Ground.</p>
+      <a href="#" class="btn btn-primary">Add to Cart</a>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1602610731201-6b22c04de9a0?auto=format&fit=crop&w=500&q=80" alt="1kg Bag">
+      <h4>1kg - Medium-Dark Roast</h4>
+      <p>Available as Whole Beans or Ground.</p>
+      <a href="#" class="btn btn-primary">Add to Cart</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2 style="text-align:center; margin-bottom:2rem;">Our Story</h2>
+  <p style="max-width:800px; margin:auto; text-align:center;">2nd Cup Organic Coffee is inspired by African mornings and the moment between cups. We source organic, high-quality beans, roast them with care, and deliver a coffee that invites you to slow down and savor the experience.</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 2nd Cup Organic Coffee | <a href="mailto:info@2ndcupcoffee.co.za" style="color:#fff; text-decoration:underline;">Contact Us</a></p>
+</footer>
+
+</body>
+</html>
